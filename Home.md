@@ -39,13 +39,13 @@
 6. 框架配置介绍
    框架内的各个模块可以通过AppConfig中的静态函数, 获取指定类型的配置. 这些配置统一通过 DlUtils::initial_path(argv) 进行获取读入.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/utils%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 7. 进程CPU 内存实时记录
-   server_proc模块可以通过实时记录/proc下的进程信息, 保存进程实时使用CPU和内存情况.[详细介绍](code/src/server_proc/README.md)
+   server_proc模块可以通过实时记录/proc下的进程信息, 保存进程实时使用CPU和内存情况.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/server_proc%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 8. 时序ulog存储
-   Ulogger是一种高效的时间序列数据记录格式.可以实时存储数据,生成ulog文件.通过其他软件的解析,可以绘制出数据变化的曲线图.[详细介绍](code/src/corelib/include/ulg/README.md)
+   Ulogger是一种高效的时间序列数据记录格式.可以实时存储数据,生成ulog文件.通过其他软件的解析,可以绘制出数据变化的曲线图.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/ULogger)
 9. 日志落盘
-   server_log模块可以将INFO等日志信息输出到文件中.[详细介绍](code/src/server_log/README.md)
+   server_log模块可以将INFO等日志信息输出到文件中.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/server_log%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 10. 使用protobuf作为通用通信格式
-   [详细介绍](code/src/proto_data/README.md)
+   [详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/proto_data%E6%A8%A1%E5%9D%97%E4%BB%8B%E7%BB%8D)
 
 ## 框架后续的发展规划
 
