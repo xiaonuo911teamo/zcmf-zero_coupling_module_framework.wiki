@@ -29,7 +29,7 @@
 1. 服务机制&消息机制
    服务机制和消息机制在messager中实现, [详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/messager-%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 2. 线程安装的变量封装
-   现已提供线程安全的变量封装以及vector/queue封装.[详细介绍](code/src/corelib/include/core/README.md)
+   现已提供线程安全的变量封装以及vector/queue封装.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%E4%BB%8B%E7%BB%8D)
 3. 模块线程管理
    每个模块使用独立线程，模块运行模式提供2+1的方案。触发式调度模式和定时循环式处理模式+任务池模式。[详细介绍](code/src/corelib/include/pipe/README.md)
 4. 标准化log输出
