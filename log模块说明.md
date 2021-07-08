@@ -2,7 +2,7 @@
 log模块中定义了 DEBUG/INFO/WARNING/ERROR/FATAL/DIRECT 几种输出方式，同时还会publish每个消息，
 log_debug/log_info/log_warning/log_error/log_fatal/log_direct，可以通过subscribe获得这些消息。
 
-日志的输出格式如：[INFO tid:1988 05/15 17:51 file.cpp:348] Hello World!
+日志的输出格式如：`[INFO tid:1988 05/15 17:51 file.cpp:348] Hello World!`
 如果定义USE_GLOG，则使用glog的实现方式，否则使用iv_log中的实现。
 
 
