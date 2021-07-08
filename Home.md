@@ -27,7 +27,7 @@
 ## 框架现有的功能
 
 1. 服务机制&消息机制
-   服务机制和消息机制在messager中实现, [详细介绍](code/src/corelib/include/message/README.md)
+   服务机制和消息机制在messager中实现, [详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/messager-%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 2. 线程安装的变量封装
    现已提供线程安全的变量封装以及vector/queue封装.[详细介绍](code/src/corelib/include/core/README.md)
 3. 模块线程管理
