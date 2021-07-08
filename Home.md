@@ -35,7 +35,7 @@
 4. 标准化log输出
    提供六种等级的log输出模式，适用于不同场景，依次为DEBUG/INFO/WARNING/ERROR/FATAL/DIRECT。[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/log%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 5. 类似与电信号中断机制的信号诊断功能 
-   通过模拟电信号中**中断触发方式**, 对连续信号提供诊断支持.[详细介绍](code/src/corelib/include/diag/diagnose.hpp)
+   通过模拟电信号中**中断触发方式**, 对连续信号提供诊断支持.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/%E8%AF%8A%E6%96%AD%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 6. 框架配置介绍
    框架内的各个模块可以通过AppConfig中的静态函数, 获取指定类型的配置. 这些配置统一通过 DlUtils::initial_path(argv) 进行获取读入.[详细介绍](https://github.com/xiaonuo911teamo/zcmf-zero_coupling_module_framework/wiki/utils%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E)
 7. 进程CPU 内存实时记录
