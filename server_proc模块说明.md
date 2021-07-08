@@ -5,7 +5,7 @@
 
 <dl>
 <p align="center">
-<img alt="进程信息" src="../../../doc/images/processing_info.png" width="480"/>
+<img alt="进程信息" src="./images/processing_info.png" width="480"/>
 </p>
 </dl>
 
@@ -13,7 +13,7 @@
 
 <dl>
 <p align="center">
-<img alt="进程曲线图" src="../../../doc/images/processing_curve.png" width="1080"/>
+<img alt="进程曲线图" src="./images/processing_curve.png" width="1080"/>
 </p>
 </dl>
 
